@@ -47,6 +47,12 @@ gRPC/Connect transport. Runs on Node, browsers, Vite, SvelteKit, Next.js, Bun, D
 
 ---
 
+## Upgrading to 2.0.0
+
+Regenerate clients, codecs and models together. Check singleton members for `undefined` before using their value. Use a Connect server and supply a duplex-capable transport for bidirectional calls. Replace granular timeout settings with a single request budget such as `WithTimeout(0.05)` for 50 milliseconds.
+
+[Release notes](CHANGELOG.md)
+
 ## Installation
 
 ```bash

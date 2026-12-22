@@ -2,6 +2,14 @@
 
 All notable changes to `@metaengine/protobuf-fetch` will be documented in this file.
 
+## [2.0.0]
+
+Generated Fetch clients preserve singleton oneof presence, encode 64-bit integers as decimal strings and reject unsafe numbers. Streams use Connect JSON envelopes and report terminal errors. With `--date-transformation`, the generated codec converts timestamp fields to `Date` objects.
+
+**Migration** Regenerate clients, codecs and models together. Check singleton members for `undefined` before using their value. Use a Connect server and supply a duplex-capable transport for bidirectional calls. Replace granular timeout settings with a single request budget such as `WithTimeout(0.05)` for 50 milliseconds.
+
+[Generator 2.0.0](https://www.nuget.org/packages/MetaEngine.TypeScript.Protobuf.Fetch/2.0.0)
+
 ## [1.0.1] - 2026-12-01
 
 Maintenance release. Updated package publishing metadata.
